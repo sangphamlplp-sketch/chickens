@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ThinkLap Clone</title>
+
+<link rel="stylesheet" href="main.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f3f3f3;
+}
+
+/* HEADER */
+
+.header{
+background:black;
+padding:15px 50px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+color:white;
+}
+
+.logo{
+font-size:35px;
+font-weight:bold;
+color:orange;
+}
+
+.search-box{
+display:flex;
+width:500px;
+}
+
+.search-box input{
+width:100%;
+padding:12px;
+border:none;
+outline:none;
+border-radius:30px 0 0 30px;
+}
+
+.search-box button{
+width:60px;
+border:none;
+background:orange;
+color:black;
+font-size:20px;
+border-radius:0 30px 30px 0;
+cursor:pointer;
+}
+
+.header-icons{
+display:flex;
+gap:25px;
+}
+
+.header-icons div{
+text-align:center;
+font-size:14px;
+}
+
+/* MENU */
+
+.menu{
+background:#ffb100;
+padding:15px 50px;
+display:flex;
+gap:30px;
+align-items:center;
+font-weight:bold;
+}
+
+.menu-btn{
+background:#d58f00;
+padding:12px 18px;
+border-radius:5px;
+}
+
+/* BRAND */
+
+.brand-container{
+display:flex;
+gap:20px;
+padding:20px;
+background:white;
+margin:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.brand{
+padding:15px 25px;
+background:#f5f5f5;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* CATEGORY */
+
+.category{
+display:flex;
+justify-content:center;
+gap:50px;
+background:white;
+margin:20px;
+padding:30px;
+flex-wrap:wrap;
+}
+
+.category-item{
+text-align:center;
+}
+
+.circle{
+width:70px;
+height:70px;
+border-radius:50%;
+background:#eee;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:auto;
+font-size:30px;
+}
+
+/* FILTER */
+
+.filter{
+background:white;
+margin:20px;
+padding:20px;
+}
+
+.price{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+flex-wrap:wrap;
+}
+
+.price button{
+padding:10px 15px;
+border:1px solid #ccc;
+border-radius:8px;
+background:white;
+cursor:pointer;
+}
+
+.dropdown{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+select{
+padding:12px;
+border-radius:8px;
+}
+
+/* SORT */
+
+.sort{
+padding:20px;
+display:flex;
+gap:30px;
+margin-left:20px;
+}
+
+.sort a{
+text-decoration:none;
+color:blue;
+}
+
+/* FLOAT CHAT */
+
+.chat-box{
+position:fixed;
+left:10px;
+bottom:50px;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.chat-item{
+width:200px;
+background:white;
+padding:15px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+font-weight:bold;
+}
+
+.cart{
+position:fixed;
+right:20px;
+top:300px;
+width:60px;
+height:60px;
+background:orange;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:25px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+<div class="logo">
+ThinkLap
+</div>
+
+<div class="search-box">
+<input type="text" placeholder="Tìm kiếm...">
+<button>
+<i class="fa fa-search"></i>
+</button>
+</div>
+
+<div class="header-icons">
+
+<div>
+<i class="fa fa-phone"></i><br>
+Liên hệ
+</div>
+
+<div>
+<i class="fa fa-newspaper"></i><br>
+Tin tức
+</div>
+
+<div>
+<i class="fa fa-wrench"></i><br>
+Bảo hành
+</div>
+
+</div>
+
+</div>
+
+<div class="menu">
+
+<div class="menu-btn">
+☰ DANH MỤC SẢN PHẨM
+</div>
+
+<div>Trang chủ</div>
+<div>Máy tính xách tay</div>
+<div>Laptop Sinh Viên</div>
+
+</div>
+
+
+<div class="brand-container">
+
+<div class="brand">Acer</div>
+<div class="brand">ASUS</div>
+<div class="brand">Dell</div>
+<div class="brand">Lenovo</div>
+<div class="brand">HP</div>
+<div class="brand">MSI</div>
+<div class="brand">LG</div>
+<div class="brand">MacBook</div>
+
+</div>
+
+
+<div class="category">
+
+<div class="category-item">
+<div class="circle">
+<i class="fa fa-graduation-cap"></i>
+</div>
+Học tập
+</div>
+
+<div class="category-item">
+<div class="circle">
+<i class="fa fa-gamepad"></i>
+</div>
+Gaming
+</div>
+
+<div class="category-item">
+<div class="circle">
+<i class="fa fa-desktop"></i>
+</div>
+Đồ họa
+</div>
+
+<div class="category-item">
+<div class="circle">
+<i class="fa fa-laptop"></i>
+</div>
+Mỏng nhẹ
+</div>
+
+</div>
+
+
+<div class="filter">
+
+<div class="price">
+
+<button>Dưới 5 triệu</button>
+<button>10 - 15 triệu</button>
+<button>15 - 20 triệu</button>
+<button>20 - 30 triệu</button>
+<button>Trên 50 triệu</button>
+
+</div>
+
+<div class="dropdown">
+
+<select>
+<option>RAM</option>
+<option>8GB</option>
+<option>16GB</option>
+<option>32GB</option>
+</select>
+
+<select>
+<option>CPU</option>
+<option>Intel i5</option>
+<option>Intel i7</option>
+<option>Ryzen 5</option>
+</select>
+
+<select>
+<option>Card đồ họa</option>
+<option>RTX 3050</option>
+<option>RTX 4060</option>
+</select>
+
+</div>
+
+</div>
+
+
+<div class="sort">
+
+<b>Sắp xếp theo:</b>
+
+<a href="#">Mới nhất</a>
+<a href="#">Giá tăng</a>
+<a href="#">Giá giảm</a>
+<a href="#">Lượt xem</a>
+
+</div>
+<script src="grid.js"></script>
+
+<div class="chat-box">
+
+<div class="chat-item">
+Messenger
+</div>
+
+<div class="chat-item">
+Zalo
+</div>
+
+<div class="chat-item">
+0247.106.9999
+</div>
+
+</div>
+
+<div class="cart">
+
+<i class="fa fa-shopping-cart"></i>
+
+<span class="cart-count">
+0
+</span>
+
+</div>
+<footer class="footer">
+<h3>ThinkLap</h3>
+<p>Địa chỉ: Hà Nội</p>
+<p>Hotline: 0123456789</p>
+<p>Email: support@thinklap.com</p>
+</footer>
+</body>
+</html>
